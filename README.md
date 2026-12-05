@@ -45,9 +45,9 @@ A Flutter Web + Firebase application built for **LITM (Love Is The Message)** th
    - Click any event card to inspect its date, time, street address, organizer, and description.
    - Click **RSVP to Attend**, and the button updates immediately and a **Going** badge appears on the home feed card.
 3. **Switch Cities:**
-   - Click the city pill in the top-right AppBar to switch to another supported city.
+   - Click the city in the top-right AppBar to switch to another supported city.
    - Verify that distinct local events and street addresses load and that RSVP states remain isolated per city.
-4. **Test Session Persistence & Account Deletion:**
+4. **Account Deletion:**
    - Open the top-right profile menu and click **Log Out** to verify immediate redirection to the login screen.
    - Log back in with the same credentials to confirm returning users bypass the initial city prompt and land directly on their saved city.
    - Use **Delete Account** from the profile menu to confirm clean removal of both the Firestore user document and Firebase Authentication user.
