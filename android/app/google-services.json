@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "48837794564",
+    "project_id": "litm-task",
+    "storage_bucket": "litm-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48837794564:android:7ef32ebcdd8663789a4e51",
+        "android_client_info": {
+          "package_name": "com.example.event_visualisation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "48837794564-2u3dtrlecat0rvj9jr9laf1ir9hqep75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuiPOQiFd3seOD_B5kTcDH_sprhUR856w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "48837794564-2u3dtrlecat0rvj9jr9laf1ir9hqep75.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

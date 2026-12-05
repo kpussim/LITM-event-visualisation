@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>48837794564-q15j2nqipo14tm6h8evlcin60p35d4ge.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.48837794564-q15j2nqipo14tm6h8evlcin60p35d4ge</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCHDWR1MK2d25wjxfomMDJe-3wJPhom9SA</string>
+	<key>GCM_SENDER_ID</key>
+	<string>48837794564</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.eventVisualisation</string>
+	<key>PROJECT_ID</key>
+	<string>litm-task</string>
+	<key>STORAGE_BUCKET</key>
+	<string>litm-task.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:48837794564:ios:b40aa3579ec144bf9a4e51</string>
+</dict>
+</plist>
